@@ -1,7 +1,7 @@
 # Links to all Psets
 
-[Around the House](https://docs.cs50.net/2018/ap/problems/house/house.html)
-[Tech Spotlight](https://docs.cs50.net/2018/ap/problems/tech/tech.html)
+*[Around the House](https://docs.cs50.net/2018/ap/problems/house/house.html)
+*[Tech Spotlight](https://docs.cs50.net/2018/ap/problems/tech/tech.html)
 [Everyday Algorithms](https://docs.cs50.net/2018/ap/problems/algorithms/algorithms.html)
 [Scratch](https://docs.cs50.net/2018/ap/problems/scratch/scratch.html)
 [Hello](https://docs.cs50.net/2018/ap/problems/hello/hello.html)
