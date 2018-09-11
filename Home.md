@@ -1,5 +1,6 @@
 # Links to all CS50 AP 2018 Psets
 
+## Unit 0
 * [Around the House](https://docs.cs50.net/2018/ap/problems/house/house.html)
 * [Tech Spotlight](https://docs.cs50.net/2018/ap/problems/tech/tech.html)
 * [Everyday Algorithms](https://docs.cs50.net/2018/ap/problems/algorithms/algorithms.html)
@@ -31,7 +32,28 @@
 * [Sudoku](https://docs.cs50.net/2018/ap/problems/sudoku/sudoku.html)
 * [Finder](https://docs.cs50.net/2018/ap/problems/finder/finder.html)
 * [Music](https://docs.cs50.net/2018/ap/problems/music/music.html)
-* [Sudoku](https://docs.cs50.net/2018/ap/problems/sudoku/sudoku.html)
-* [Sudoku](https://docs.cs50.net/2018/ap/problems/sudoku/sudoku.html)
-* [Sudoku](https://docs.cs50.net/2018/ap/problems/sudoku/sudoku.html)
-* [Sudoku](https://docs.cs50.net/2018/ap/problems/sudoku/sudoku.html)
+* [Whodunit](https://docs.cs50.net/2018/ap/problems/whodunit/whodunit.html)
+* [Recover](https://docs.cs50.net/2018/ap/problems/recover/recover.html)
+* [Resize (less)](https://docs.cs50.net/2018/ap/problems/resize/less/resize.html)
+* [Resize (more)](https://docs.cs50.net/2018/ap/problems/resize/more/resize.html)
+## Unit A
+* [Calc 2.0](https://docs.cs50.net/2018/ap/problems/calc/2/calc2.html)
+* [Leaky](https://docs.cs50.net/2018/ap/problems/leaky/leaky.html)
+* [Autocomplete](https://docs.cs50.net/2018/ap/problems/autocomplete/autocomplete.html)
+* [Decisions](https://docs.cs50.net/2018/ap/problems/decisions/decisions.html)
+* [Mispellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+## Unit B
+* [Blockdude](https://docs.cs50.net/2018/ap/problems/blockdude/blockdude.html)
+* [Huff](https://docs.cs50.net/2018/ap/problems/huff/huff.html)
+* [Puff](https://docs.cs50.net/2018/ap/problems/puff/puff.html)
+* [Degrees of Scalability](https://docs.cs50.net/2018/ap/problems/scalability/scalability.html)
+* [Server](https://docs.cs50.net/2018/ap/problems/server/server.html)
+## Unit 5
+* [_Be The Teacher_](https://docs.cs50.net/2018/ap/problems/teacher/teacher.html)
+* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+
