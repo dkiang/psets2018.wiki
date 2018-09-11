@@ -4,6 +4,7 @@
 * [_Around the House_](https://docs.cs50.net/2018/ap/problems/house/house.html)
 * [_Tech Spotlight_](https://docs.cs50.net/2018/ap/problems/tech/tech.html)
 * [_Everyday Algorithms_](https://docs.cs50.net/2018/ap/problems/algorithms/algorithms.html)
+## Unit 1
 * [Scratch](https://docs.cs50.net/2018/ap/problems/scratch/scratch.html)
 * [Hello](https://docs.cs50.net/2018/ap/problems/hello/hello.html)
 * [Fahrenheit](https://docs.cs50.net/2018/ap/problems/fahrenheit/fahrenheit.html)
@@ -15,6 +16,7 @@
 * [Mario (more)](https://docs.cs50.net/2018/ap/problems/mario/more/mario.html)
 * [_Me, Myself, and UI_](https://docs.cs50.net/2018/ap/problems/ui/ui.html)
 * [Reverse Engineer](https://docs.cs50.net/2018/ap/problems/reverse/reverse.html)
+## Unit 2
 * [Initials (less)](https://docs.cs50.net/2018/ap/problems/initials/less/initials.html)
 * [Initials (more)](https://docs.cs50.net/2018/ap/problems/initials/more/initials.html)
 * [Old Friends](https://docs.cs50.net/2018/ap/problems/friends/friends.html)
@@ -22,6 +24,7 @@
 * [Caesar](https://docs.cs50.net/2018/ap/problems/caesar/caesar.html)
 * [Crack](https://docs.cs50.net/2018/ap/problems/crack/crack.html)
 * [Vigenère](https://docs.cs50.net/2018/ap/problems/vigenere/vigenere.html)
+## Unit 3
 * [Fifteen](https://docs.cs50.net/2018/ap/problems/fifteen/fifteen.html)
 * [Find (less)](https://docs.cs50.net/2018/ap/problems/find/less/find.html)
 * [Find (more)](https://docs.cs50.net/2018/ap/problems/find/more/find.html)
@@ -29,6 +32,7 @@
 * [_Analyze This_](https://docs.cs50.net/2018/ap/problems/analyze/analyze.html)
 * [Scramble (Part 1)](https://docs.cs50.net/2018/ap/problems/scramble/1/scramble1.html)
 * [_Simulate!_](https://docs.cs50.net/2018/ap/problems/simulate/simulate.html)
+## Unit 4
 * [Sudoku](https://docs.cs50.net/2018/ap/problems/sudoku/sudoku.html)
 * [Finder](https://docs.cs50.net/2018/ap/problems/finder/finder.html)
 * [Music](https://docs.cs50.net/2018/ap/problems/music/music.html)
@@ -52,8 +56,9 @@
 * [_Be The Teacher_](https://docs.cs50.net/2018/ap/problems/teacher/teacher.html)
 * [_Defender of the Web_](https://docs.cs50.net/2018/ap/problems/defender/defender.html)
 * [\</Unit5>](https://docs.cs50.net/2018/ap/problems/unit5/unit5.html)
-* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
-* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
-* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
-* [Misspellings](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
-
+## Unit 6
+* [Sentimental](https://docs.cs50.net/2018/ap/problems/sentimental/sentimental.html)
+* [Similarities (less)](https://docs.cs50.net/2018/ap/problems/similarities/less/similarities.html)
+* [Similarities (more)](https://docs.cs50.net/2018/ap/problems/mispellings/mispellings.html)
+* [C$50 Finance](https://docs.cs50.net/2018/ap/problems/finance/finance.html)
+* [Mashup](https://docs.cs50.net/2018/ap/problems/mashup/mashup.html)
